@@ -1,0 +1,26 @@
+{
+  "E1 pretrained + final block": {
+    "trainable": 15173734,
+    "best_val": 0.4568627450980392,
+    "test_acc": 0.4530818019190112,
+    "minutes": 2.666276180744171
+  },
+  "E2 pretrained + full": {
+    "trainable": 58352806,
+    "best_val": 0.5715686274509804,
+    "test_acc": 0.5656204260855424,
+    "minutes": 4.100760920842489
+  },
+  "E3 random + full": {
+    "trainable": 58352806,
+    "best_val": 0.054901960784313725,
+    "test_acc": 0.03252561392096276,
+    "minutes": 3.9194032828013103
+  },
+  "E4 random + final block": {
+    "trainable": 15173734,
+    "best_val": 0.024509803921568627,
+    "test_acc": 0.013010245568385103,
+    "minutes": 2.5300267855326335
+  }
+}

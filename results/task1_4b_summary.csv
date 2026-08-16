@@ -1,0 +1,5 @@
+config,trainable_params,minutes,best_val_acc,test_acc
+E1 pretrained + final block,15173734,3.95,0.9147,0.8883
+E2 pretrained + full,58352806,6.31,0.9392,0.9219
+E3 random + full,58352806,6.33,0.2294,0.1940
+E4 random + final block,15173734,3.98,0.0441,0.0359

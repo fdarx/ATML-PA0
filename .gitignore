@@ -1,0 +1,27 @@
+# datasets download themselves at runtime
+data/
+*.tar.gz
+*.tgz
+
+# large intermediate tensors - regenerable by re-running the notebooks
+# (to commit one anyway: git add -f <path>)
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# result bundles - the loose files are committed instead
+*.zip
+
+# scratch
+_figs/
+_repo_stage/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
