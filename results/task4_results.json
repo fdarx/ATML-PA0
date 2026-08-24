@@ -1,0 +1,21 @@
+{
+  "hyperparameters": {
+    "epochs": 15,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "hidden_dim": 400,
+    "optimizer": "Adam"
+  },
+  "z2": {
+    "latent_dim": 2,
+    "final_loss": 151.26828327636719,
+    "final_recon_loss": 145.27531237792968,
+    "final_kl": 5.992971095275879
+  },
+  "z10": {
+    "latent_dim": 10,
+    "final_loss": 109.1060073079427,
+    "final_recon_loss": 90.51547931315105,
+    "final_kl": 18.59052794596354
+  }
+}
