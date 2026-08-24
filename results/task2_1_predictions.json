@@ -1,0 +1,14 @@
+{
+  "dog": {
+    "label": "Samoyed, Samoyede",
+    "confidence": 0.6963342428207397
+  },
+  "cats_remotes": {
+    "label": "Egyptian cat",
+    "confidence": 0.9374417066574097
+  },
+  "bear": {
+    "label": "brown bear, bruin, Ursus arctos",
+    "confidence": 0.9971696734428406
+  }
+}

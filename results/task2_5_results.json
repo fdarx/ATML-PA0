@@ -1,0 +1,10 @@
+{
+  "cls": {
+    "best_C": 0.01,
+    "test_acc": 0.994625
+  },
+  "mean_pool": {
+    "best_C": 0.1,
+    "test_acc": 0.9945
+  }
+}
