@@ -1,0 +1,53 @@
+{
+  "plain_label": {
+    "prompts": [
+      "airplane",
+      "bird",
+      "car",
+      "cat",
+      "deer",
+      "dog",
+      "horse",
+      "monkey",
+      "ship",
+      "truck"
+    ],
+    "accuracy": 0.94375,
+    "baseline_accuracy": 0.962625,
+    "delta_pp": -1.8874999999999975
+  },
+  "prompted_text": {
+    "prompts": [
+      "a photo of a airplane.",
+      "a photo of a bird.",
+      "a photo of a car.",
+      "a photo of a cat.",
+      "a photo of a deer.",
+      "a photo of a dog.",
+      "a photo of a horse.",
+      "a photo of a monkey.",
+      "a photo of a ship.",
+      "a photo of a truck."
+    ],
+    "accuracy": 0.964125,
+    "baseline_accuracy": 0.973,
+    "delta_pp": -0.8874999999999966
+  },
+  "descriptive": {
+    "prompts": [
+      "a photo of a airplane, a type of vehicle.",
+      "a photo of a bird, a type of animal.",
+      "a photo of a car, a type of vehicle.",
+      "a photo of a cat, a type of animal.",
+      "a photo of a deer, a type of animal.",
+      "a photo of a dog, a type of animal.",
+      "a photo of a horse, a type of animal.",
+      "a photo of a monkey, a type of animal.",
+      "a photo of a ship, a type of vehicle.",
+      "a photo of a truck, a type of vehicle."
+    ],
+    "accuracy": 0.967625,
+    "baseline_accuracy": 0.974875,
+    "delta_pp": -0.725000000000009
+  }
+}
