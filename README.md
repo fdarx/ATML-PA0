@@ -37,7 +37,6 @@ Doersch's reference tutorial.
 notebooks/   executed notebooks, figures inline
 figures/     figures as PNG
 results/     the numbers behind the figures, CSV/JSON
-report/      report in NeurIPS format
 ```
 
 Large intermediate tensors are not committed — they are regenerable by re-running the
@@ -47,10 +46,11 @@ notebooks.
 
 ## Running
 
-Kaggle notebook, **GPU T4** accelerator, **Internet enabled** (datasets and pretrained
-weights download at runtime). Run each notebook top to bottom; all seeds are fixed at 42.
+Kaggle notebook, **GPU T4 x2** accelerator, **Internet enabled** (datasets and
+pretrained weights download at runtime). Run each notebook top to bottom.
 
-Task 1 takes roughly 1 h 45 m end to end.
+Task 1 takes roughly 1 h 45 m end to end. Tasks 3 and 4 are much shorter, at roughly
+8 minutes and 5 minutes respectively.
 
 ---
 
@@ -58,7 +58,7 @@ Task 1 takes roughly 1 h 45 m end to end.
 
 | Task | Notebook | Report |
 |---|---|---|
-| 1 — CNNs | ✅ | — |
-| 2 — ViT | — | — |
-| 3 — CLIP | — | — |
-| 4 — VAE | — | — |
+| 1 — CNNs | ✅ | ✅ |
+| 2 — ViT | ✅ | ✅ |
+| 3 — CLIP | ✅ | ✅ |
+| 4 — VAE | ✅ | ✅ |

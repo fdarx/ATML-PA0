@@ -13,6 +13,9 @@ data/
 # result bundles - the loose files are committed instead
 *.zip
 
+# report is kept out of the public repo
+report/
+
 # scratch
 _figs/
 _repo_stage/
